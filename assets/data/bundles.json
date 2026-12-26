@@ -1,0 +1,14 @@
+[
+    {
+        "id": "Spring_Foraging",
+        "name": "Spring Foraging",
+        "room": "crafs_room",
+        "required_count": 4,
+        "items": [
+            "daffodil",
+            "dandelion",
+            "leek",
+            "wild_horseradish"
+        ]
+    }
+]
