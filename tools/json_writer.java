@@ -57,7 +57,7 @@ public static void main(String[] args){
                         "    \"type\": "+type+",\r\n" + //
                         "\r\n" + //
                         "    \"obtain\": {\r\n" + //
-                        "        \"seasons\": "+seasons+ "\r\n" + //
+                        "        \"seasons\": "+seasons+ ",\r\n" + //
                         "        \"locations\": "+locations+"\r\n" + //
                         "    }\n},");
         System.out.println(result);

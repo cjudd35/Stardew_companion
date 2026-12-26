@@ -2,7 +2,7 @@
     {
         "id": "spring_foraging",
         "name": "Spring Foraging",
-        "room": "crafs_room",
+        "room": "crafts_room",
         "required_count": 4,
         "items": [
             "daffodil",
@@ -16,7 +16,7 @@
     {
         "id": "summer_foraging",
         "name": "Summer Foraging",
-        "room": "crafs_room",
+        "room": "crafts_room",
         "required_count":3,
         "items":[
             "grape",
@@ -29,7 +29,7 @@
     {
         "id":"fall_foraging",
         "name": "Fall Foraging",
-        "room": "crafs_room",
+        "room": "crafts_room",
         "required_count": 4,
         "items":[
             "common_mushroom",
@@ -43,7 +43,7 @@
     {
         "id": "winter_foraging",
         "name":"Winter Foraging",
-        "room": "crafs_room",
+        "room": "crafts_room",
         "required_count": 4,
         "items":[
             "winter_root",
@@ -57,7 +57,7 @@
     {
         "id": "construction",
         "name": "Construction",
-        "room":"crafs_room",
+        "room":"crafts_room",
         "required_count":4,
         "items":[
             "wood",
@@ -70,7 +70,7 @@
     {
         "id": "exotic_foraging",
         "name": "Exotic Foraging",
-        "room": "crafs_room",
+        "room": "crafts_room",
         "required_count": 5,
         "items":[
             "coconut",
@@ -83,6 +83,6 @@
             "pine_tar",
             "morel"
         ],
-        "reward": "Autumns Bounty(5)"
+        "reward": "Autumn's Bounty(5)"
     }
 ]

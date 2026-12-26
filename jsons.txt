@@ -7,3 +7,273 @@
         "locations": ["Farm", "Forrest", "Mountain"]
     }
 },
+{   "id": "sap",
+    "name": "Sap",
+    "type": "forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Spring"],
+        "locations": ["Farm", "Forest", "Mountains"]
+    }
+},
+{   "id": "fiddlehead_fern",
+    "name": "Fiddlehead Fern",
+    "type": "forage",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Secret Woods"]
+    }
+},
+{   "id": "grape",
+    "name": "Grape",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Woods", "Mountain"]
+    }
+},
+{   "id": "red_mushroom",
+    "name": "Red Mushroom",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Summer", "Fall"],
+        "locations": ["Woods", "Farm Cave"]
+    }
+},
+{   "id": "spice_berry",
+    "name": "Spice Berry",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Forest", "Mountain"]
+    }
+},
+{   "id": "sweet_pea",
+    "name": "Sweet Pea",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Pelican Town", "Forest"]
+    }
+},
+{   "id": "blackberry",
+    "name": "Blackberry",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Pelican Town", "Forest"]
+    }
+},
+{   "id": "chanterelle",
+    "name": "Chanterelle",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Forest"]
+    }
+},
+{   "id": "hazelnut",
+    "name": "Hazelnut",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Mountain", "Woods"]
+    }
+},
+{   "id": "purple_mushroom",
+    "name": "Purple Mushroom",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm Cave", "Mines"]
+    }
+},
+{   "id": "wild_plum",
+    "name": "Wild Plum",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Mountain", "Woods"]
+    }
+},
+{   "id": "crocus",
+    "name": "Crocus",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["Pelican Town", "Mountain", "Woods", "Forest"]
+    }
+},
+{   "id": "crystal_fruit",
+    "name": "Crystal Fruit",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["Forest", "Mountain", "Woods", "Pelican Town"]
+    }
+},
+{   "id": "holly",
+    "name": "Holly",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["Woods", "Pelican Town", "Forest", "Mountain"]
+    }
+},
+{   "id": "snow_yam",
+    "name": "Snow Yam",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["Tilling"]
+    }
+},
+{   "id": "winter_root",
+    "name": "Winter Root",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["Tilling"]
+    }
+},
+{   "id": "clam",
+    "name": "Clam",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Beach"]
+    }
+},
+{   "id": "cockle",
+    "name": "Cockle",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Beach"]
+    }
+},
+{   "id": "coral",
+    "name": "Coral",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Beach"]
+    }
+},
+{   "id": "mussel",
+    "name": "Mussel",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Beach"]
+    }
+},
+{   "id": "nautilus_shell",
+    "name": "Nautilus Shell",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["Beach"]
+    }
+},
+{   "id": "oyster",
+    "name": "Oyster",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Beach"]
+    }
+},
+{   "id": "rainbow_shell",
+    "name": "Rainbow Shell",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Beach"]
+    }
+},
+{   "id": "sea_urchin",
+    "name": "Sea Urchin",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Beach"]
+    }
+},
+{   "id": "seaweed",
+    "name": "Seaweed",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "cave_carrot",
+    "name": "Cave Carrot",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "cactus_fruit",
+    "name": "Cactus Fruit",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Desert"]
+    }
+},
+{   "id": "coconut",
+    "name": "Coconut",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Desert"]
+    }
+},
+{   "id": "ginger",
+    "name": "Ginger",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Ginger Island"]
+    }
+},
+{   "id": "magma_cap",
+    "name": "Magma Cap",
+    "type": "Forage",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Ginger Island"]
+    }
+},
