@@ -1,6 +1,6 @@
 [
     {
-        "id": "Spring_Foraging",
+        "id": "spring_foraging",
         "name": "Spring Foraging",
         "room": "crafs_room",
         "required_count": 4,
@@ -9,6 +9,80 @@
             "dandelion",
             "leek",
             "wild_horseradish"
-        ]
+        ],
+        "reward":"Spring Seeds(30)"
+    },
+
+    {
+        "id": "summer_foraging",
+        "name": "Summer Foraging",
+        "room": "crafs_room",
+        "required_count":3,
+        "items":[
+            "grape",
+            "spice_berry",
+            "sweet_pea"
+        ],
+        "reward": "Summer Seeds(30)"
+    },
+
+    {
+        "id":"fall_foraging",
+        "name": "Fall Foraging",
+        "room": "crafs_room",
+        "required_count": 4,
+        "items":[
+            "common_mushroom",
+            "wild_plum",
+            "hazelnut",
+            "blackberry"
+        ],
+        "reward": "Fall Seeds(30)"
+    },
+
+    {
+        "id": "winter_foraging",
+        "name":"Winter Foraging",
+        "room": "crafs_room",
+        "required_count": 4,
+        "items":[
+            "winter_root",
+            "crystal_fruit",
+            "snow_yam",
+            "crocus"
+        ],
+        "reward": "Winter Seeds(30)"
+    },
+
+    {
+        "id": "construction",
+        "name": "Construction",
+        "room":"crafs_room",
+        "required_count":4,
+        "items":[
+            "wood",
+            "wood",
+            "stone",
+            "hardwood"
+        ],
+        "reward": "Charcoal Kiln"
+    },
+    {
+        "id": "exotic_foraging",
+        "name": "Exotic Foraging",
+        "room": "crafs_room",
+        "required_count": 5,
+        "items":[
+            "coconut",
+            "cactus_fruit",
+            "cave_carrot",
+            "red_mushroom",
+            "purple_mushroom",
+            "maple_syrup",
+            "oak_resin",
+            "pine_tar",
+            "morel"
+        ],
+        "reward": "Autumns Bounty(5)"
     }
 ]
