@@ -1,12 +1,4 @@
-{   "id": "sap",
-    "name": "Sap",
-    "type": "Forage",
 
-    "obtain": {
-        "seasons": ["Spring", "Summer", "Fall", "Winter"]
-        "locations": ["Farm", "Forrest", "Mountain"]
-    }
-},
 {   "id": "sap",
     "name": "Sap",
     "type": "forage",

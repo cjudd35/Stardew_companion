@@ -1,0 +1,81 @@
+[
+    {
+    "name": "Crafts Room",
+    "id": "crafts_room",
+    "bundles":[
+        "spring_foraging",
+        "summer_foraging",
+        "fall_foraging",
+        "winter_foraging",
+        "construction",
+        "exotic_foraging" 
+        ]
+    },
+
+    {
+        "name": "Pantry",
+        "id": "pantry",
+        "bundles":[
+            "spring_crops",
+            "summer_crops",
+            "fall_crops",
+            "quality_crops",
+            "animal",
+            "artisan"
+        ]
+    },
+
+    {
+        "name": "Fish Tank",
+        "id": "fish_tank",
+        "bundles":[
+            "river_fish",
+            "lake_fish",
+            "ocean_fish",
+            "night_fish",
+            "crab_pot",
+            "specialty_fish"
+        ]
+    },
+
+    {
+        "name":"Boiler",
+        "id": "boiler",
+        "bundles":[
+            "blacksmith",
+            "geologist's",
+            "adventurer's"
+        ]
+    },
+
+    {
+        "name": "Bulletin Board",
+        "id": "bulletin_board",
+        "bundles":[
+            "chef's",
+            "dye",
+            "field_research",
+            "fodder",
+            "enchanter's"
+        ]
+    },
+
+    {
+        "name": "Vault",
+        "id": "vault",
+        "bundles":[
+            "2500",
+            "5000",
+            "10000",
+            "25000"
+        ]
+    },
+
+    {
+        "name": "Missing",
+        "id": "missing",
+        "bundles":[
+            "missing"
+        ]
+    }
+]
