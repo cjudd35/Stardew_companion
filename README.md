@@ -91,8 +91,27 @@ Phase 0.2 - big day
 
 	program will run on version 1.0 after the rest of the jsons are added.
 
-# Next Milestone 1.0
+ phase 0.3
 
 	Hope to be in a finished version 1.0 state at the end of adding the item and bundle json info.
 
 	Afterwards will be moving a lot of unused files to a different folder to declutter the project.
+
+ phase 0.4
+
+	Did not finish like I hoped, but made a lot of progress. Need to add more jsons to fill out the rest of the items.json file.
+
+	Added all fish to items.json
+
+	added all bundles to bundles.json
+
+	all rooms work, all bundles work, not all bundles have needed items.
+
+	Need to figure out quality and quantity exceptions
+
+	apple dev reared its ugly head. not sure how to move past that, but going to work on android deployment first.
+
+	Once i finish adding the rest of the items that are in the standard bundles, should be good to test v1.0 on android device.
+
+	
+

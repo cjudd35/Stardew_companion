@@ -84,5 +84,328 @@
             "morel"
         ],
         "reward": "Autumn's Bounty(5)"
+    },
+    {
+        "id": "crops",
+        "name": "Spring Crops",
+        "room": "pantry",
+        "required_count": 4,
+        "items":[
+            "parsnip",
+            "green_bean",
+            "cauliflower",
+            "potato"
+        ],
+        "reward": "Speend Gro (20)"
+    },
+    {
+        "id": "summer_crops",
+        "name": "Summer Crops",
+        "room": "pantry",
+        "required_count": 4,
+        "items":[
+            "tomato",
+            "hot_pepper",
+            "blueberry",
+            "melon"
+        ],
+        "reward": "Quality Sprinkler"
+    },
+    {
+        "id": "fall_crops",
+        "name": "Fall Crops",
+        "room": "pantry",
+        "required_count": 4,
+        "items":[
+            "corn",
+            "eggplant",
+            "pumpkin",
+            "yam"
+        ],
+        "reward": "Bee House"
+    },
+    {
+        "id": "quality_crops",
+        "name": "Quality Crops (GOLD)",
+        "room": "pantry",
+        "required_count": 3,
+        "items":[
+            "parsnip",
+            "melon",
+            "pumpkin",
+            "corn"
+        ],
+        "reward": "Preserves Jar"
+    },
+    {
+        "id": "animal",
+        "name":"Animal",
+        "room":"pantry",
+        "required_count": 5,
+        "items": [
+            "large_milk",
+            "large_egg_brown",
+            "large_egg_white",
+            "large_goat_milk",
+            "wool",
+            "duck_egg"
+        ],
+        "reward": "Cheese Press"
+    },
+    {
+        "id": "artisan",
+        "name": "Artisan",
+        "room": "pantry",
+        "required_count": 6,
+        "items":[
+            "truffle_oil",
+            "cloth",
+            "goat_cheese",
+            "cheese",
+            "honey",
+            "jelly",
+            "apple",
+            "apricot",
+            "orange",
+            "peach",
+            "pomegranate",
+            "cherry"
+        ],
+        "reward": "Keg"
+    },
+    {
+        "id": "river_fish",
+        "name": "River Fish",
+        "room": "fish_tank",
+        "required_count": 4,
+        "items":[
+            "sunfish",
+            "catfish",
+            "shad",
+            "tiger_trout"
+        ],
+        "reward": "Deluxe Bait (30)"
+    },
+    {
+      "id": "lake_fish",
+      "name": "Lake Fish",
+      "room": "fish_tank",
+      "required_count": 4,
+      "items": [
+        "largemouth_bass",
+        "carp",
+        "bullhead",
+        "sturgeon"
+      ],
+      "reward": "Dressed Spinner"
+    },
+    {
+        "id": "ocean_fish",
+        "name": "Ocean Fish",
+        "room": "fish_tank",
+        "required_count": 4,
+        "items":[
+            "sardine",
+            "tuna",
+            "red_snapper",
+            "tilapia"
+        ],
+        "reward": "Warp Totem: Beach (5)"
+    },
+    {
+        "id": "night_fish",
+        "name": "Night Fish",
+        "room": "fish_tank",
+        "required_count": 3,
+        "items":[
+            "walleye",
+            "bream",
+            "eel"
+        ],
+        "reward": "Glow Ring"
+    },
+    {
+        "id": "crab_pot",
+        "name": "Crab Pot",
+        "room": "fish_tank",
+        "required_count": 5,
+        "items":[
+            "lobster",
+            "crayfish",
+            "crab",
+            "cockle",
+            "mussel",
+            "shrimp",
+            "snail",
+            "periwinkle",
+            "oyster",
+            "clam"
+        ],
+        "reward": "Crab Pot (3)"
+    },
+    {
+        "id": "specialty_fish",
+        "name": "Specialty Fish",
+        "room": "fish_tank",
+        "required_count": 4,
+        "items":[
+            "pufferfish",
+            "ghostfish",
+            "sandfish",
+            "woodskip"
+        ],
+        "reward": "Dish O' The Sea (5)"
+    },
+    {
+        "id": "blacksmith's",
+        "name": "Blacksmith's",
+        "room": "boiler",
+        "required_count": 3,
+        "items":[
+            "copper_bar",
+            "iron_bar",
+            "gold_bar"
+        ],
+        "reward": "Furnace"
+    },
+    {
+        "id": "geologist's",
+        "name": "Geologist's",
+        "room": "boiler",
+        "required_count": 4,
+        "items": [
+            "quarts",
+            "eath_crystal",
+            "frozen_tear",
+            "fire_quartz"
+        ],
+        "reward": "Omni Geode (5)"
+    },
+    {
+        "id": "adventurer's",
+        "name": "Adventurer's",
+        "room":"boiler",
+        "required_count": 2,
+        "items":[
+            "slime",
+            "bat_wing",
+            "solar_essence",
+            "void_essence"
+        ],
+        "reward": "Small Magnet Ring"
+    },
+    {
+        "id": "chef's",
+        "name": "Chef's",
+        "room": "bulletin_board",
+        "required_count": 6,
+        "items":[
+            "maple_syrup",
+            "fiddlehead_fern",
+            "truffle",
+            "poppy",
+            "maki_roll",
+            "fried_egg"
+        ],
+        "reward": "Pink Cake (3)"
+    },
+    {
+        "id": "dye",
+        "name": "Dye",
+        "room": "bulletin_board",
+        "required_count": 6,
+        "items":[
+            "red_mushroom",
+            "sea_urchin",
+            "sunflower",
+            "duck_feather",
+            "aquamarine",
+            "red_cabbage"
+        ],
+        "reward": "Seed Maker"
+    },
+    {
+        "id": "field_research",
+        "name": "Field Research",
+        "room": "bulletin_board",
+        "required_count": 4,
+        "items": [
+            "purple_mushroom",
+            "nautilus_shell",
+            "chub",
+            "frozen_geode"
+        ],
+        "reward": "Recycling Machine"
+    },
+    {
+        "id": "fodder",
+        "name": "Fodder",
+        "room": "bulletin_board",
+        "required_count": 3,
+        "items":[
+            "wheat",
+            "hay",
+            "apple"
+        ],
+        "reward": "Heater"
+    },
+    {
+        "id": "enchanter's",
+        "name": "Enchanter's",
+        "room": "bulletin_board",
+        "required_count": 4,
+        "items":[
+            "oak_resin",
+            "wine",
+            "rabbit's_foot",
+            "pomegranate"
+        ],
+        "reward": "Gold Bar"
+    },
+    {
+        "id": "2500",
+        "name": "2,500",
+        "room":"vault",
+        "required_count": 1,
+        "items":[],
+        "reward": "Chocolate Cake"
+    },
+    {
+        "id": "5000",
+        "name":"5,000",
+        "room":"vault",
+        "required_count":1,
+        "items":[],
+        "reward": "Quality Fertilizer (30)"
+    },
+    {
+        "id": "10000",
+        "name":"10,000",
+        "room":"vault",
+        "required_count":1,
+        "items":[],
+        "reward": "Lightning Rod"
+    },
+    {
+        "id": "25000",
+        "name":"25,000",
+        "room":"vault",
+        "required_count":1,
+        "items":[],
+        "reward": "Crystalarium"
+    },
+    {
+        "id":"missing",
+        "name": "Missing",
+        "room": "Missing",
+        "required_count": 5,
+        "items":[
+            "wine",
+            "dinosaur_mayonnaise",
+            "prismatic_shard",
+            "ancient_fruit",
+            "void_salmon",
+            "caviar"
+        ]
     }
 ]

@@ -269,3 +269,561 @@
         "locations": ["Ginger Island"]
     }
 },
+{   "id": "pufferfish",
+    "name": "Pufferfish",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "anchovy",
+    "name": "Anchovy",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Fall"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "tuna",
+    "name": "Tuna",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Summer", "Winter"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "sardine",
+    "name": "Sardine",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Fall", "Winter"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "bream",
+    "name": "Bream",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["River"]
+    }
+},
+{   "id": "largemouth_bass",
+    "name": "Largemouth Bass",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Mountain Lake"]
+    }
+},
+{   "id": "smallmouth_bass",
+    "name": "Smallmouth Bass",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Fall"],
+        "locations": ["River", "Forest Pond"]
+    }
+},
+{   "id": "rainbow_trout",
+    "name": "Rainbow Trout",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["River", "Mountain Lake"]
+    }
+},
+{   "id": "salmon",
+    "name": "Salmon",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["River"]
+    }
+},
+{   "id": "walleye",
+    "name": "Walleye",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Fall (rain)", "Winter (rain)"],
+        "locations": ["River", "Mountain Lake", "Forest Pond"]
+    }
+},
+{   "id": "perch",
+    "name": "Perch",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["River", "Mountain Lake"]
+    }
+},
+{   "id": "carp",
+    "name": "Carp",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Mountain Lake", "Secret Woods", "Sewers"]
+    }
+},
+{   "id": "catfish",
+    "name": "Catfish",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring (rain)", "Fall (rain)", "Winter (rain)"],
+        "locations": ["River"]
+    }
+},
+{   "id": "pike",
+    "name": "Pike",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Summer", "Winter"],
+        "locations": ["River", "Forest Pond"]
+    }
+},
+{   "id": "sunfish",
+    "name": "Sunfish",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer"],
+        "locations": ["River"]
+    }
+},
+{   "id": "red_mullet",
+    "name": "Red Mullet",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Summer", "Winter"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "herring",
+    "name": "Herring",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Winter"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "eel",
+    "name": "Eel",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring (rain)", "Fall (rain)"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "octopus",
+    "name": "Octopus",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "red_snapper",
+    "name": "Red Snapper",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Summer (rain)", "Fall (rain)", "Winter (rain)"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "squid",
+    "name": "Squid",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "sea_cucumber",
+    "name": "Sea Cucumber",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Fall", "Winter"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "super_cucumber",
+    "name": "Super Cucumber",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Summer", "Fall"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "ghostfish",
+    "name": "Ghostfish",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "stonefish",
+    "name": "Stonefish",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "ice_pip",
+    "name": "Ice Pip",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "lava_eel",
+    "name": "Lava Eel",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "sandfish",
+    "name": "Sandfish",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Desert"]
+    }
+},
+{   "id": "scorpion_carp",
+    "name": "Scorpion Carp",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Desert"]
+    }
+},
+{   "id": "flounder",
+    "name": "Flounder",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "midnight_carp",
+    "name": "Midnight Carp",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Fall", "Winter"],
+        "locations": ["Forest Pond", "Mountain Lake"]
+    }
+},
+{   "id": "sturgeon",
+    "name": "Sturgeon",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Summer", "Winter"],
+        "locations": ["Mountain Lake"]
+    }
+},
+{   "id": "tiger_trout",
+    "name": "Tiger Trout",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Fall", "Winter"],
+        "locations": ["River"]
+    }
+},
+{   "id": "bullhead",
+    "name": "Bullhead",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Mountain Lake"]
+    }
+},
+{   "id": "tilapia",
+    "name": "Tilapia",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Summer", "Fall"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "chub",
+    "name": "Chub",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["River", "Mountain Lake"]
+    }
+},
+{   "id": "dorado",
+    "name": "Dorado",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Forest River"]
+    }
+},
+{   "id": "albacore",
+    "name": "Albacore",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Fall", "Winter"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "shad",
+    "name": "Shad",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring (rain)", "Summer (rain)", "Fall (rain)"],
+        "locations": ["River"]
+    }
+},
+{   "id": "lingcod",
+    "name": "Lingcod",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["River", "Mountain Lake"]
+    }
+},
+{   "id": "halibut",
+    "name": "Halibut",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Winter"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "woodskip",
+    "name": "Woodskip",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Secret Woods"]
+    }
+},
+{   "id": "void_salmon",
+    "name": "Void Salmon",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Witch's Swamp"]
+    }
+},
+{   "id": "slimejack",
+    "name": "Slimejack",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Mutant Bug Lair"]
+    }
+},
+{   "id": "stingray",
+    "name": "Stingray",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Pirate Cove"]
+    }
+},
+{   "id": "lionfish",
+    "name": "Lionfish",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Ginger Island Ocean"]
+    }
+},
+{   "id": "blue_discus",
+    "name": "Blue Discus",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Ginger Island River"]
+    }
+},
+{   "id": "goby",
+    "name": "Goby",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall", "Winter"],
+        "locations": ["Forest Waterfalls"]
+    }
+},
+{   "id": "midnight_squid",
+    "name": "Midnight Squid",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["Night Market"]
+    }
+},
+{   "id": "spook_fish",
+    "name": "Spook Fish",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["Night Market"]
+    }
+},
+{   "id": "blobfish",
+    "name": "Blobfish",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["Night Market"]
+    }
+},
+{   "id": "clam",
+    "name": "Clam",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "lobster",
+    "name": "Lobster",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "crab",
+    "name": "Crab",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "shrimp",
+    "name": "Shrimp",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "snail",
+    "name": "Snail",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Freshwater"]
+    }
+},
+{   "id": "periwinkle",
+    "name": "Periwinkle",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Freshwater"]
+    }
+},
+{   "id": "green_algae",
+    "name": "Green Algae",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Freshwater"]
+    }
+},
+{   "id": "white_algae",
+    "name": "White Algae",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines", "Sewers", "Mutant Bug Lair", "Witch's Swamp"]
+    }
+},
+{   "id": "sea_jelly",
+    "name": "Sea Jelly",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Ocean"]
+    }
+},
+{   "id": "river_jelly",
+    "name": "River Jelly",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Freshwater"]
+    }
+},
+{   "id": "cave_jelly",
+    "name": "Cave Jelly",
+    "type": "fish",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},

@@ -77,6 +77,8 @@ class _BundleScreenState extends State<BundleScreen> {
           final item = bundleItems[index];
           final List<dynamic> locations = item['obtain']?['locations'] ?? [];
           final label = locations.length == 1 ? 'Location:' : 'Locations:';
+          final List<dynamic> seasons = item['obtain']?['seasons'];
+          final label2 = seasons.length ==1 ? 'Season: ': 'Seasons';
 
           return ExpansionTile(
             title: Text(item['name']),
@@ -85,6 +87,9 @@ class _BundleScreenState extends State<BundleScreen> {
             children: [
               Text(label),
               for (final location in locations) Text('- $location'),
+              Text('___________________'),
+              Text(label2),
+              for (final season in seasons) Text('- $season')
             ],
           );
         },
