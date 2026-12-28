@@ -114,4 +114,16 @@ Phase 0.2 - big day
 	Once i finish adding the rest of the items that are in the standard bundles, should be good to test v1.0 on android device.
 
 	
+ phase 0.5
 
+	Added the rest of the item jsons for the community center.
+
+	Added all crops
+
+	added all animal producst (not artisan)
+
+	probably going to add an element inside of the "obtain":{} that is recipe, recipe locations, etc. for the cooked items
+
+	going to test this version before making any further changes, and will likely call this version v1.0 if i do not have to make any more changes for realworld device use.
+
+	

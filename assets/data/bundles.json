@@ -148,7 +148,7 @@
             "large_egg_white",
             "large_goat_milk",
             "wool",
-            "duck_egg"
+            "egg_duck"
         ],
         "reward": "Cheese Press"
     },
@@ -274,8 +274,8 @@
         "room": "boiler",
         "required_count": 4,
         "items": [
-            "quarts",
-            "eath_crystal",
+            "quartz",
+            "earth_crystal",
             "frozen_tear",
             "fire_quartz"
         ],
@@ -397,7 +397,7 @@
     {
         "id":"missing",
         "name": "Missing",
-        "room": "Missing",
+        "room": "missing",
         "required_count": 5,
         "items":[
             "wine",

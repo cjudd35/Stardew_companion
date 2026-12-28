@@ -827,3 +827,768 @@
         "locations": ["Mines"]
     }
 },
+{   "id": "blue_jazz",
+    "name": "Blue Jazz",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "carrot",
+    "name": "Carrot",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "cauliflower",
+    "name": "Cauliflower",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "coffee_bean",
+    "name": "Coffee Bean",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "garlic",
+    "name": "Garlic",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "green_bean",
+    "name": "Green Bean",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "kale",
+    "name": "Kale",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "parsnip",
+    "name": "Parsnip",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "potato",
+    "name": "Potato",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "rhubarb",
+    "name": "Rhubarb",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "strawberry",
+    "name": "Strawberry",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "tulip",
+    "name": "Tulip",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "unmilled_rice",
+    "name": "Unmilled Rice",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "blueberry",
+    "name": "Blueberry",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "corn",
+    "name": "Corn",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer", "Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "hops",
+    "name": "Hops",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "hot_pepper",
+    "name": "Hot Pepper",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "melon",
+    "name": "Melon",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "poppy",
+    "name": "Poppy",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "radish",
+    "name": "Radish",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "red_cabbage",
+    "name": "Red Cabbage",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "starfruit",
+    "name": "Starfruit",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "summer_spangle",
+    "name": "Summer Spangle",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "summer_squash",
+    "name": "Summer Squash",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": [],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "sunflower",
+    "name": "Sunflower",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer", "Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "tomato",
+    "name": "Tomato",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "wheat",
+    "name": "Wheat",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer", "Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "amaranth",
+    "name": "Amaranth",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "artichoke",
+    "name": "Artichoke",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "beet",
+    "name": "Beet",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "bok_choy",
+    "name": "Bok Choy",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "broccoli",
+    "name": "Broccoli",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "cranberries",
+    "name": "Cranberries",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "eggplant",
+    "name": "Eggplant",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "fairy_rose",
+    "name": "Fairy Rose",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "grape",
+    "name": "Grape",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "pumpkin",
+    "name": "Pumpkin",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "yam",
+    "name": "Yam",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "powdermelon",
+    "name": "Powdermelon",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Winter"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "ancient_fruit",
+    "name": "Ancient Fruit",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "quartz",
+    "name": "Quartz",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "earth_crystal",
+    "name": "Earth Crystal",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "frozen_tear",
+    "name": "Frozen Tear",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "fire_quartz",
+    "name": "Fire Quartz",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "prismatic_shard",
+    "name": "Prismatic Shard",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "geode",
+    "name": "Geode",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "frozen_geode",
+    "name": "Frozen Geode",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "magma_geode",
+    "name": "Magma Geode",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "egg_white",
+    "name": "Egg",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "large_egg_white",
+    "name": "Large Egg",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "egg_brown",
+    "name": "Brown Egg",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "large_egg_brown",
+    "name": "Large Brown Egg",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "egg_void",
+    "name": "Void Egg",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "egg_golden",
+    "name": "Golden Egg",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "egg_duck",
+    "name": "Duck Egg",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "duck_feather",
+    "name": "Duck Feather",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "wool",
+    "name": "Wool",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "rabbit's_foot",
+    "name": "Rabbit's Foot",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "egg_dinosaur",
+    "name": "Dinsoaur Egg",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "milk",
+    "name": "Milk",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "large_milk",
+    "name": "Large Milk",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "goat_milk",
+    "name": "Goat Milk",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "large_goat_milk",
+    "name": "Large Goat Milk",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "truffle",
+    "name": "Truffle",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "egg_ostrich",
+    "name": "Ostrich Egg",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "wood",
+    "name": "Wood",
+    "type": "forage",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Trees"]
+    }
+},
+{   "id": "stone",
+    "name": "Stone",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Stone"]
+    }
+},
+{   "id": "hardwood",
+    "name": "Hardwood",
+    "type": "forrage",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Secret Woods", "Large Logs", "Large Stumps"]
+    }
+},
+{   "id": "truffle_oil",
+    "name": "Truffle Oil",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "cloth",
+    "name": "Cloth",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "goat_cheese",
+    "name": "Goat Cheese",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "cheese",
+    "name": "Cheese",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "honey",
+    "name": "Honey",
+    "type": "animal",
+
+    "obtain": {
+        "seasons": ["Spring", "Summer", "Fall"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "jelly",
+    "name": "Jelly",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "copper_bar",
+    "name": "Copper Bar",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "iron_bar",
+    "name": "Iron Bar",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "gold_bar",
+    "name": "Gold Bar",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "slime",
+    "name": "Slime",
+    "type": "monster",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "bat_wing",
+    "name": "Bat Wing",
+    "type": "monster",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "solar_essence",
+    "name": "Solar Essence",
+    "type": "monster",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "void_essence",
+    "name": "Void Essence",
+    "type": "monster",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "maki_roll",
+    "name": "Maki Roll",
+    "type": "cooking",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "fried_egg",
+    "name": "Fried Egg",
+    "type": "cooking",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Farm"]
+    }
+},
+{   "id": "aquamarine",
+    "name": "Aquarmarine",
+    "type": "mineral",
+
+    "obtain": {
+        "seasons": ["ALL"],
+        "locations": ["Mines"]
+    }
+},
+{   "id": "hay",
+    "name": "Hay",
+    "type": "crop",
+
+    "obtain": {
+        "seasons": ["Summer", "Fall"],
+        "locations": ["Farm"]
+    }
+},
